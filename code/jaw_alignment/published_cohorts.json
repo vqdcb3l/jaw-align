@@ -1,0 +1,187 @@
+{
+  "source": "Distinguishing odontogenic cysts from jaw tumors through federated vision-language alignment, Tables 1, 5, 9, 12 and 25; Sections 2.6, 4.3, 4.9 and 4.10",
+  "sites": {
+    "A": {
+      "cohort": "retrospective",
+      "role": "development",
+      "region": "I",
+      "patients": 2874,
+      "lesions": 3102,
+      "cysts": 2158,
+      "tumours": 944,
+      "scanners": [
+        "V1",
+        "V2"
+      ],
+      "start_year": 2015,
+      "last_month": "2024-06"
+    },
+    "B": {
+      "cohort": "retrospective",
+      "role": "development",
+      "region": "I",
+      "patients": 2481,
+      "lesions": 2684,
+      "cysts": 1873,
+      "tumours": 811,
+      "scanners": [
+        "V1"
+      ],
+      "start_year": 2015,
+      "last_month": "2024-06"
+    },
+    "C": {
+      "cohort": "retrospective",
+      "role": "development",
+      "region": "II",
+      "patients": 1866,
+      "lesions": 2015,
+      "cysts": 1401,
+      "tumours": 614,
+      "scanners": [
+        "V2",
+        "V3"
+      ],
+      "start_year": 2016,
+      "last_month": "2024-06"
+    },
+    "D": {
+      "cohort": "retrospective",
+      "role": "development",
+      "region": "II",
+      "patients": 1637,
+      "lesions": 1764,
+      "cysts": 1229,
+      "tumours": 535,
+      "scanners": [
+        "V2"
+      ],
+      "start_year": 2016,
+      "last_month": "2024-06"
+    },
+    "E": {
+      "cohort": "retrospective",
+      "role": "development",
+      "region": "III",
+      "patients": 774,
+      "lesions": 832,
+      "cysts": 596,
+      "tumours": 236,
+      "scanners": [
+        "V3"
+      ],
+      "start_year": 2018,
+      "last_month": "2024-06"
+    },
+    "F": {
+      "cohort": "retrospective",
+      "role": "held_out",
+      "region": "III",
+      "patients": 1012,
+      "lesions": 1089,
+      "cysts": 731,
+      "tumours": 358,
+      "scanners": [
+        "V1",
+        "V3"
+      ],
+      "start_year": 2017,
+      "last_month": "2024-06"
+    },
+    "G": {
+      "cohort": "external",
+      "role": "external",
+      "region": "IV",
+      "patients": null,
+      "lesions": 1204,
+      "cysts": 826,
+      "tumours": 378,
+      "scanners": [
+        "V2"
+      ],
+      "start_year": 2022,
+      "last_month": "2025-03"
+    },
+    "H": {
+      "cohort": "external",
+      "role": "external",
+      "region": "IV",
+      "patients": null,
+      "lesions": 1114,
+      "cysts": 786,
+      "tumours": 328,
+      "scanners": [
+        "V4"
+      ],
+      "start_year": 2022,
+      "last_month": "2025-03"
+    }
+  },
+  "table5": {
+    "radicular_cyst": {
+      "tumour": 0,
+      "lesions": 3421
+    },
+    "dentigerous_cyst": {
+      "tumour": 0,
+      "lesions": 2388
+    },
+    "odontogenic_keratocyst": {
+      "tumour": 0,
+      "lesions": 1294
+    },
+    "other_cysts": {
+      "tumour": 0,
+      "lesions": 885
+    },
+    "ameloblastoma": {
+      "tumour": 1,
+      "lesions": 1812
+    },
+    "odontogenic_myxoma": {
+      "tumour": 1,
+      "lesions": 524
+    },
+    "other_tumours": {
+      "tumour": 1,
+      "lesions": 1162
+    }
+  },
+  "silent_window": {
+    "start": "2025-01-06",
+    "end": "2025-06-22",
+    "eligible": 2105,
+    "scored": 2000,
+    "verified": 1650,
+    "tumours_verified": 350,
+    "site_verified": {
+      "A": [
+        440,
+        96
+      ],
+      "B": [
+        420,
+        84
+      ],
+      "D": [
+        390,
+        78
+      ],
+      "F": [
+        400,
+        92
+      ]
+    }
+  },
+  "reader_panel": {
+    "cases": 240,
+    "tumours": 120,
+    "readers": 12,
+    "reader_specialties": {
+      "oral_maxillofacial_radiology": 6,
+      "oral_maxillofacial_surgery": 4,
+      "oral_medicine": 2
+    },
+    "washout_days": 28
+  }
+}

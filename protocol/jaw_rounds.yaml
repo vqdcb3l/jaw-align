@@ -1,0 +1,50 @@
+image:
+  edge: 128
+  spacing: 0.5
+  patch: 4
+  widths: [48, 96, 192, 288, 384, 512]
+  heads: [3, 4, 6, 8, 8, 8]
+  depths: [1, 1, 2, 2, 2, 2]
+  window: 4
+  expansion: 4
+text:
+  vocabulary: 30512
+  length: 256
+  token_limit: 256
+  width: 256
+  heads: 8
+  layers: 12
+  feedforward: 1024
+  lowercase: true
+loss:
+  dimensions: 512
+  classes: 12
+  temperature: 0.07
+  paired_weight: 1.0
+  summary_candidates: [0.25, 0.5, 1.0]
+  summary_weight: 0.5
+  reversal_weight: 0.1
+  subtype_weight: 1.0
+train:
+  rounds: 60
+  freeze_after: 20
+  batch: 8
+  accumulate: 2
+  epochs: 1
+  lr: 0.0003
+  decay: 0.01
+  patience: 8
+  seed: 71
+  held_fraction: 0.15
+  sites: [A, B, C, D, E]
+  precision: float32
+  initialisation: pretrained
+  strategy: summaries
+  backbone: axial
+  exclude_scanner: none
+exchange:
+  perturb: true
+  epsilon: 2.0
+  delta: 0.00001
+  public_radius_cap: 1.0
+  orders: [2, 3, 4, 8, 12, 16, 24, 32, 48, 64, 96, 128, 192, 256]

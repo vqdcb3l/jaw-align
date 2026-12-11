@@ -1,0 +1,5 @@
+Distinguishing odontogenic cysts from jaw tumors through federated vision-language alignment
+
+The manuscript, tables, figures, institutional records, clinical vocabulary and learned parameters remain subject to their respective rights and access terms.
+
+PyTorch and OmegaConf use the BSD-3-Clause license. NumPy and SciPy distributions include BSD licenses and additional component notices. Each dependency's distributed license and copyright notices apply.

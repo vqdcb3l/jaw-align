@@ -1,0 +1,42 @@
+{
+  "full": [],
+  "image_only": [
+    "loss.paired_weight=0",
+    "loss.reversal_weight=0"
+  ],
+  "weight_averaging": [
+    "train.strategy=weights",
+    "loss.summary_weight=0",
+    "exchange.perturb=false"
+  ],
+  "no_site_projection": [
+    "loss.reversal_weight=0"
+  ],
+  "unperturbed": [
+    "exchange.perturb=false"
+  ],
+  "pooled": [
+    "train.strategy=pooled",
+    "loss.paired_weight=0",
+    "loss.reversal_weight=0",
+    "loss.summary_weight=0",
+    "exchange.perturb=false"
+  ],
+  "single_a": [
+    "train.strategy=local",
+    "train.sites=[A]",
+    "loss.summary_weight=0",
+    "exchange.perturb=false"
+  ],
+  "convolutional": [
+    "train.backbone=convolutional",
+    "train.initialisation=scratch"
+  ],
+  "no_image_initialisation": [
+    "train.initialisation=scratch"
+  ],
+  "withhold_v3": ["train.exclude_scanner=V3", "train.sites=[A,B,C,D]"],
+  "short_report": [
+    "text.token_limit=40"
+  ]
+}

@@ -1,0 +1,19 @@
+repos:
+  - repo: local
+    hooks:
+      - id: ruff
+        name: Python lint
+        entry: ruff check
+        language: system
+        types: [python]
+      - id: black
+        name: Format check
+        entry: black --check
+        language: system
+        types: [python]
+      - id: mypy
+        name: Research library types
+        entry: mypy --strict code/jaw_alignment
+        language: system
+        pass_filenames: false
+        types: [python]
